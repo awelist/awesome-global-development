@@ -61,6 +61,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [The Global Fund](https://www.theglobalfund.org/) – Funding to fight AIDS, tuberculosis, and malaria.
 - [PATH](https://www.path.org/) – Innovation and solutions in global health equity.
 - [MSF (Doctors Without Borders)](https://www.msf.org/) – Emergency medical humanitarian aid in conflict zones.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Open multilingual public health directory with 60 browser-private clinical calculators, 52 evidence-based quizzes across 28 specialties, 134,700+ Vietnam medical & BHYT facilities, and 15-language navigation (Zero-PHI, educational reference only).
 
 ## Education & Literacy
 
