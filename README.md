@@ -1,12 +1,24 @@
-# Awesome Global Development [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome)
+# Awesome Global Development
 
-[![DOI](https://zenodo.org/badge/1010866672.svg)](https://doi.org/10.5281/zenodo.19673358) <br />
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010866672.svg)](https://doi.org/10.5281/zenodo.19673358)
+
+## Table of Contents
+
+- [Organizations & Networks](#organizations-networks)
+- [Data & Research Platforms](#data-research-platforms)
+- [Development Finance](#development-finance)
+- [Global Health](#global-health)
+- [Education & Literacy](#education-literacy)
+- [Gender Equality](#gender-equality)
+- [Food Security & Agriculture](#food-security-agriculture)
+- [Humanitarian Response](#humanitarian-response)
+- [Infrastructure & Access](#infrastructure-access)
+- [Sustainable Development Goals (SDGs)](#sustainable-development-goals-sdgs)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
@@ -15,20 +27,6 @@
 Global development focuses on improving quality of life around the world through sustainable economic growth, public health, education, infrastructure, governance, and human rights. This list is intended for researchers, policy makers, NGOs, and global citizens.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Organizations & Networks](#organizations--networks)
-- [Data & Research Platforms](#data--research-platforms)
-- [Development Finance](#development-finance)
-- [Global Health](#global-health)
-- [Education & Literacy](#education--literacy)
-- [Gender Equality](#gender-equality)
-- [Food Security & Agriculture](#food-security--agriculture)
-- [Humanitarian Response](#humanitarian-response)
-- [Infrastructure & Access](#infrastructure--access)
-- [Sustainable Development Goals (SDGs)](#sustainable-development-goals-sdgs)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Organizations & Networks
 
@@ -104,7 +102,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - **[Awesome Sustainability](https://github.com/awelist/awesome-sustainability)** – Environmental sustainability tools and solutions.
 - **[Awesome Internet Freedom](https://github.com/awelist/awesome-internet-freedom)** – Resources to defend open access and digital rights.
 - **[Awesome Civic Tech](https://github.com/awelist/awesome-civic-tech)** – Technology advancing civic engagement and participation.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
