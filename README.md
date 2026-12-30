@@ -97,11 +97,11 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Human Rights](https://github.com/awelist/awesome-human-rights)** – Tools and organizations supporting human rights work.
-- **[Awesome Open Data](https://github.com/awelist/awesome-open-data)** – Public datasets for development, transparency, and research.
-- **[Awesome Sustainability](https://github.com/awelist/awesome-sustainability)** – Environmental sustainability tools and solutions.
-- **[Awesome Internet Freedom](https://github.com/awelist/awesome-internet-freedom)** – Resources to defend open access and digital rights.
-- **[Awesome Civic Tech](https://github.com/awelist/awesome-civic-tech)** – Technology advancing civic engagement and participation.
+- [Awesome Human Rights](https://github.com/awelist/awesome-human-rights) – Tools and organizations supporting human rights work.
+- [Awesome Open Data](https://github.com/awelist/awesome-open-data) – Public datasets for development, transparency, and research.
+- [Awesome Sustainability](https://github.com/awelist/awesome-sustainability) – Environmental sustainability tools and solutions.
+- [Awesome Internet Freedom](https://github.com/awelist/awesome-internet-freedom) – Resources to defend open access and digital rights.
+- [Awesome Civic Tech](https://github.com/awelist/awesome-civic-tech) – Technology advancing civic engagement and participation.
 
 ## Contribute
 
